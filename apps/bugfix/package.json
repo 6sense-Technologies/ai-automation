@@ -28,7 +28,7 @@
     "@cursor/sdk": "^1.0.27",
     "dotenv": "^17.2.4",
     "fastify": "^5.11.3",
-    "mongodb": "^7.5.0",
+    "mongodb": "^8.0.0",
     "pino": "^10.3.1",
     "simple-git": "^3.28.0",
     "yaml": "^2.8.2",

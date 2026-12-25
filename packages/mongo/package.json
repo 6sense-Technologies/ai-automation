@@ -12,7 +12,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "mongodb": "^7.5.0"
+    "mongodb": "^8.0.0"
   },
   "devDependencies": {
     "typescript": "^5.9.3"
